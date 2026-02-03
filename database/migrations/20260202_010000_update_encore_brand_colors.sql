@@ -6,7 +6,7 @@
 -- Primary Red Accent: #D32F2F (for buttons and CTAs)
 -- Dark Navy/Charcoal: #222222 (header and title text)
 -- Light Gray Background: #F9F9F9 (section backgrounds)
--- Link Blue: #0056B3 (secondary accent)
+-- Dark: #000000 (secondary accent)
 
 UPDATE tenants 
 SET 

@@ -13,7 +13,7 @@
    * A different format will require also updating the theme in tailwind.config.ts.
   */
   :root {
-    /* Light theme (secondary) */
+    /* Light theme - Encore Mortgage Color Palette */
     --background: 0 0% 98%;
     --foreground: 217 32% 17%;
 
@@ -23,16 +23,18 @@
     --popover: 0 0% 100%;
     --popover-foreground: 217 32% 17%;
 
-    --primary: 221 100% 50%;
+    /* Primary: Encore Purple (#667eea = hsl(233, 79%, 71%)) */
+    --primary: 233 79% 71%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 189 100% 45%;
+    /* Secondary: Encore Dark Purple (#764ba2 = hsl(273, 37%, 47%)) */
+    --secondary: 273 37% 47%;
     --secondary-foreground: 0 0% 100%;
 
     --muted: 217 12% 63%;
     --muted-foreground: 217 8% 41%;
 
-    --accent: 38 92% 50%;
+    --accent: 233 79% 71%;
     --accent-foreground: 217 32% 17%;
 
     --destructive: 0 84.2% 60.2%;
@@ -40,22 +42,22 @@
 
     --border: 217 20% 87%;
     --input: 0 0% 100%;
-    --ring: 221 100% 50%;
+    --ring: 233 79% 71%;
 
     --radius: 0.5rem;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 217 32% 17%;
-    --sidebar-primary: 221 100% 50%;
+    --sidebar-primary: 233 79% 71%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 189 100% 45%;
+    --sidebar-accent: 273 37% 47%;
     --sidebar-accent-foreground: 0 0% 100%;
     --sidebar-border: 217 20% 87%;
-    --sidebar-ring: 221 100% 50%;
+    --sidebar-ring: 233 79% 71%;
   }
 
   .dark {
-    /* Dark theme - Primary */
+    /* Dark theme - Encore Mortgage Color Palette */
     --background: 217 32% 17%;
     --foreground: 0 0% 98%;
 
@@ -65,16 +67,18 @@
     --popover: 217 32% 22%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 221 100% 55%;
+    /* Primary: Encore Purple (#667eea) */
+    --primary: 233 79% 71%;
     --primary-foreground: 217 32% 17%;
 
-    --secondary: 189 100% 50%;
-    --secondary-foreground: 217 32% 17%;
+    /* Secondary: Encore Dark Purple (#764ba2) */
+    --secondary: 273 37% 47%;
+    --secondary-foreground: 0 0% 100%;
 
     --muted: 217 12% 40%;
     --muted-foreground: 217 8% 68%;
 
-    --accent: 38 92% 55%;
+    --accent: 233 79% 71%;
     --accent-foreground: 217 32% 17%;
 
     --destructive: 0 84.2% 60.2%;
@@ -82,16 +86,16 @@
 
     --border: 217 32% 27%;
     --input: 217 32% 27%;
-    --ring: 221 100% 55%;
+    --ring: 233 79% 71%;
 
     --sidebar-background: 217 32% 12%;
     --sidebar-foreground: 0 0% 95%;
-    --sidebar-primary: 221 100% 55%;
+    --sidebar-primary: 233 79% 71%;
     --sidebar-primary-foreground: 217 32% 12%;
-    --sidebar-accent: 189 100% 50%;
+    --sidebar-accent: 273 37% 47%;
     --sidebar-accent-foreground: 217 32% 12%;
     --sidebar-border: 217 32% 27%;
-    --sidebar-ring: 221 100% 55%;
+    --sidebar-ring: 233 79% 71%;
   }
 }
 

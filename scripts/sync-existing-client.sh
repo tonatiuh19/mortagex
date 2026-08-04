@@ -76,11 +76,16 @@ CLIENT_FILES=(
     ".env.local"
     "CLIENT_README.md"
     "vercel.json"
+    "client/pages/Index.tsx"
+    "client/pages/Home.tsx"
+    "client/components/layout/MortagexHeader.tsx"
+    "client/components/layout/Footer.tsx"
+    "public/"
 )
 
 for file in "${CLIENT_FILES[@]}"; do
-    if [[ -f "$file" ]]; then
-        cp "$file" "$BACKUP_DIR/" 2>/dev/null || true
+    if [[ -f "$file" ]] || [[ -d "$file" ]]; then
+        cp -r "$file" "$BACKUP_DIR/" 2>/dev/null || true
         print_info "Backed up: $file"
     fi
 done
@@ -145,6 +150,9 @@ print_step "Step 6: Restoring client-specific files"
 for file in "${CLIENT_FILES[@]}"; do
     if [[ -f "$BACKUP_DIR/$file" ]]; then
         cp "$BACKUP_DIR/$file" "$file"
+        print_success "Restored: $file"
+    elif [[ -d "$BACKUP_DIR/$file" ]]; then
+        cp -r "$BACKUP_DIR/$file" "$file"
         print_success "Restored: $file"
     fi
 done
